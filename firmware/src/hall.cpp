@@ -27,7 +27,7 @@ void checkHall(){
             fixSpeed(turnTime);
         }
     }
-    oldHall = hall;
+    oldHall = hallD;
 }
 
 int getAngle(){
