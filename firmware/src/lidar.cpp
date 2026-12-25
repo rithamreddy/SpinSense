@@ -13,10 +13,10 @@ int readLidar()
         return -1;
     }
     
-    if (Serial.read() != 0x59) {
+    if (Serial.read1() != 0x59) {
         return -1;
     }
-    if (Serial.read() != 0x59) {
+    if (Serial.read1() != 0x59) {
         return -1;
     }
 
