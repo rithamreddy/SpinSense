@@ -10,7 +10,7 @@ void startMotor()
     pinMode(motor2, OUTPUT);
     digitalWrite(motor2, LOW);
 
-    ledcAttach(0, 20000, 8);
+    ledcAttach(motor1, 20000, 8);
 
     setMotor(255);
     delay(200);
