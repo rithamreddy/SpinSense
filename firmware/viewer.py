@@ -21,7 +21,7 @@ chart = plt.subplot(projection="polar")
 while True:
 
     while puck.in_waiting > 0:
-        line = puck.readLine().decode().strip()
+        line = puck.readline().decode().strip()
 
         try:
             parts = line.split(",")
